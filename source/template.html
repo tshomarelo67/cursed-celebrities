@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cursed Celebrities</title>
+<meta name="claude:search" content="A fan-made parody website that reimagines 16 famous people as sorcerers in a Jujutsu Kaisen style world. Visitors browse character cards, search by name or grade, open a profile to read each celebrity's cursed technique, domain expansion, moves and binding vow, and compare them on a power ranking. Dark ink and blood-red design with talisman-yellow accents, like an anime character database or fan wiki.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#100e13;--ink:#f3efe6;--mut:#a9a2ad;--red:#d0142f;--tal:#f2d14b;--card:#1b1820;--line:#2e2a34}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Dela Gothic One","Zen Kaku Gothic New",sans-serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:rgba(16,14,19,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-family:"Dela Gothic One";font-weight:400;font-size:20px;margin-right:auto}
+nav b i{color:var(--red);font-style:normal}
+nav a{text-decoration:none;color:var(--mut);padding:10px 4px}nav a:hover{color:var(--ink)}
+.hero{background:var(--red);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px;min-height:min(78vh,620px);padding-block:40px}
+.hero h1{font-size:clamp(40px,7vw,76px)}
+.hero p{font-size:18px;max-width:30em;margin:18px 0 26px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;background:var(--bg);color:var(--ink);border-radius:4px;text-decoration:none;font-weight:700}
+.btn.alt{background:transparent;border:2px solid #fff;color:#fff;margin-left:10px}
+.hero svg{width:100%;max-height:540px}
+.spin{transform-origin:200px 200px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+section{padding:64px 0}
+h2{font-size:clamp(32px,4.5vw,48px);margin-bottom:10px}
+.sub{color:var(--mut);margin:0 0 28px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+input,select{font:inherit;font-size:16px;min-height:46px;padding:0 14px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:4px}
+input{flex:1 1 240px}
+:focus-visible{outline:3px solid var(--tal);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--red)}
+.card svg{display:block;width:100%;aspect-ratio:4/3}
+.card div{padding:14px 16px 18px}
+.card h3{font-size:22px}
+.card small{display:block;color:var(--tal);margin:4px 0 8px;font-weight:700}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.empty{color:var(--mut)}
+#rank{background:var(--tal);color:#16130a}
+#rank .sub{color:#4a4020}
+.row{display:grid;grid-template-columns:2.2em minmax(0,11em) minmax(0,1fr) 2.6em;align-items:center;gap:12px;padding:7px 0;border-bottom:1px solid rgba(0,0,0,.12);text-decoration:none}
+.row:hover .bar span{background:var(--red)}
+.row b{font-family:"Dela Gothic One";font-weight:400;font-size:20px}
+.bar{height:16px;background:rgba(0,0,0,.1);border-radius:2px}
+.bar span{display:block;height:100%;background:#16130a;border-radius:2px}
+.row em{font-style:normal;font-weight:700;text-align:right}
+#d{position:fixed;inset:0;z-index:10;background:rgba(8,7,10,.8);display:none;overflow-y:auto;padding:24px 12px}
+#d.on{display:block}
+.pane{max-width:900px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-top:6px solid var(--red);border-radius:6px;overflow:hidden}
+.top{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:0}
+.top svg{width:100%;height:100%;min-height:220px;display:block}
+.top>div{padding:24px}
+.top h2{font-size:clamp(30px,4vw,42px)}
+.tag{color:var(--tal);font-weight:700;margin:6px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);padding:3px 10px;border-radius:99px;font-size:14px;color:var(--mut)}
+.body{padding:8px 24px 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.blk{grid-column:1/-1}
+.body h3{font-size:20px;margin:12px 0 6px;color:var(--ink)}
+.body h3 small{display:block;font-family:"Zen Kaku Gothic New";font-size:14px;color:var(--red);font-weight:700;margin-bottom:4px}
+.body p{margin:0 0 8px}
+.lim{color:var(--mut);font-size:15px}
+.dom{background:#0c0a0e;border-left:4px solid var(--tal);padding:16px 18px;border-radius:4px}
+ul{margin:0;padding-left:1.2em}
+.st{display:grid;grid-template-columns:7.5em minmax(0,1fr) 1.5em;gap:10px;align-items:center;font-size:15px;margin:5px 0}
+.st .bar{background:var(--line);height:10px}.st .bar span{background:var(--red)}
+.x{float:right;margin:12px;min-width:44px;min-height:44px;border:0;border-radius:4px;background:var(--bg);color:var(--ink);font-size:24px;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:14px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0}.hero svg{max-height:300px;order:-1}.top,.body{grid-template-columns:1fr}.top svg{max-height:220px}.row{grid-template-columns:2em minmax(0,1fr) 2.6em}.row .bar{grid-column:2/4}nav a.h{display:none}.btn.alt{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Cursed <i>Celebrities</i></b><a href="#roster" class="h">Roster</a><a href="#rank">Ranking</a></div></nav>
+<header class="hero"><div class="wrap">
+<div>
+<h1>What if the world's biggest stars were sorcerers?</h1>
+<p>Sixteen famous people, each given a cursed technique, a domain expansion and a place on the power ranking. Pick a card to step inside their domain.</p>
+<a class="btn" href="#roster">See the roster</a><a class="btn alt" href="#rank">Who's strongest?</a>
+</div>
+<svg viewBox="0 0 400 400" aria-hidden="true" id="seal"></svg>
+</div></header>
+<main>
+<section id="roster"><div class="wrap">
+<h2>The roster</h2>
+<p class="sub">Search by name, technique or domain, or filter by grade.</p>
+<div class="tools"><input id="q" type="search" placeholder="Search, e.g. Messi or lightning" aria-label="Search"><select id="g" aria-label="Grade"><option value="">All grades</option></select><select id="s" aria-label="Sort"><option value="r">Strongest first</option><option value="n">A to Z</option></select></div>
+<div class="grid" id="grid"></div>
+</div></section>
+<section id="rank"><div class="wrap">
+<h2>Power ranking</h2>
+<p class="sub">Overall power out of 100. Tap a name to open the profile.</p>
+<div id="bars"></div>
+</div></section>
+</main>
+<div id="d" role="dialog" aria-modal="true" aria-label="Profile"></div>
+<footer><div class="wrap">Cursed Celebrities is a fan-made parody for fun. Every technique, domain and backstory here is fiction. It is not affiliated with, or endorsed by, Jujutsu Kaisen, its creators, or any of the people featured.</div></footer>
+<script>
+{
+const D=__DATA__;
+const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hue=id=>{let h=0;for(const c of id)h=(h*31+c.charCodeAt(0))%360;return h};
+const IN={ishowspeed:'IS',mrbeast:'MB'};
+const ini0=n=>n.split(/\s+/).filter(w=>/^[A-Z]/i.test(w)).slice(0,2).map(w=>w[0].toUpperCase()).join('');
+const ini=p=>IN[p.id]||ini0(p.name);
+function sig(p){
+ const h=hue(p.id),n=5+h%5,r=[];
+ for(let i=0;i<n;i++){const a=i*2*Math.PI/n,x=200+150*Math.cos(a),y=150+110*Math.sin(a);r.push(`${x.toFixed(1)},${y.toFixed(1)}`)}
+ const pts=[];for(let i=0;i<n;i++)pts.push(r[(i*2)%n]);
+ return `<svg viewBox="0 0 400 300" role="img" aria-label="${E(p.name)} sigil" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="hsl(${h} 35% 14%)"/><circle cx="200" cy="150" r="130" fill="none" stroke="hsl(${h} 70% 55%)" stroke-width="2" opacity=".5"/><circle cx="200" cy="150" r="100" fill="none" stroke="#d0142f" stroke-width="10" stroke-dasharray="4 14" opacity=".7"/><polygon points="${pts.join(' ')}" fill="none" stroke="hsl(${h} 70% 60%)" stroke-width="2" opacity=".6"/><rect x="150" y="90" width="100" height="120" fill="#f2d14b" transform="rotate(${h%14-7} 200 150)"/><text x="200" y="172" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="56" fill="#16130a" transform="rotate(${h%14-7} 200 150)">${E(ini(p))}</text></svg>`}
+// hero seal
+{let s='<g class="spin">';for(let i=0;i<24;i++){const a=i*15;s+=`<rect x="196" y="12" width="8" height="${i%2?28:44}" fill="#16130a" transform="rotate(${a} 200 200)"/>`}
+s+='<circle cx="200" cy="200" r="150" fill="none" stroke="#16130a" stroke-width="3"/><circle cx="200" cy="200" r="120" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="2 10"/></g>';
+const ring=D.slice(0,16).map((p,i)=>{const a=i*22.5*Math.PI/180,x=200+150*Math.cos(a),y=200+150*Math.sin(a);return `<a href="#${E(p.id)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="17" fill="#f2d14b"/><text x="${x.toFixed(1)}" y="${(y+5).toFixed(1)}" text-anchor="middle" font-size="13" font-family="Dela Gothic One,sans-serif" fill="#16130a">${E(ini(p))}</text><title>${E(p.name)}</title></a>`}).join('');
+document.getElementById('seal').innerHTML=s+`<circle cx="200" cy="200" r="100" fill="#100e13"/><text x="200" y="192" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="22" fill="#f3efe6">DOMAIN</text><text x="200" y="226" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="22" fill="#d0142f">EXPANSION</text>`+ring}
+const G=['Special Grade','Grade 1','Semi-Grade 1','Grade 2','Grade 3','Grade 4'].filter(g=>D.some(p=>p.grade===g));
+const gs=document.getElementById('g');gs.innerHTML+=G.map(g=>`<option>${E(g)}</option>`).join('');
+const q=document.getElementById('q'),ss=document.getElementById('s'),grid=document.getElementById('grid');
+function list(){
+ const t=q.value.trim().toLowerCase(),g=gs.value;
+ let a=D.filter(p=>(!g||p.grade===g)&&(!t||[p.name,p.title,p.known_for,p.cursed_technique.name,p.domain_expansion.name,...p.signature_moves].join(' ').toLowerCase().includes(t)));
+ a.sort(ss.value==='n'?(x,y)=>x.name.localeCompare(y.name):(x,y)=>y.power_rating-x.power_rating);
+ grid.innerHTML=a.length?a.map(p=>`<a class="card" href="#${E(p.id)}">${sig(p)}<div><h3>${E(p.name)}</h3><small>${E(p.grade)} · ${E(p.power_rating)}</small><p>${E(p.cursed_technique.name)}</p></div></a>`).join(''):'<p class="empty">No sorcerer matches that search.</p>'}
+q.addEventListener('input',list);gs.addEventListener('change',list);ss.addEventListener('change',list);list();
+document.getElementById('bars').innerHTML=[...D].sort((x,y)=>y.power_rating-x.power_rating).map((p,i)=>`<a class="row" href="#${E(p.id)}"><b>${i+1}</b><span>${E(p.name)}</span><div class="bar"><span style="width:${Number(p.power_rating)}%"></span></div><em>${E(p.power_rating)}</em></a>`).join('');
+const dlg=document.getElementById('d');let last='roster';
+const L={cursed_energy:'Cursed energy',technique:'Technique',physical:'Physical',intelligence:'Intelligence',domain:'Domain'};
+function show(){
+ const id=location.hash.slice(1),p=D.find(x=>x.id===id);
+ if(!p){dlg.classList.remove('on');document.body.style.overflow='';if(id)last=id;return}
+ const c=p.cursed_technique,d=p.domain_expansion;
+ dlg.innerHTML=`<div class="pane"><button class="x" id="x" aria-label="Close">×</button><div class="top">${sig(p)}<div><h2>${E(p.name)}</h2><p class="tag">${E(p.title)}</p><div class="chips"><span>${E(p.grade)}</span><span>${E(p.affiliation)}</span><span>${E(p.known_for)}</span><span>Power ${E(p.power_rating)}</span></div></div></div>
+ <div class="body"><div class="blk"><h3><small>Cursed technique</small>${E(c.name)}</h3><p>${E(c.description)}</p><p class="lim">Limit: ${E(c.rules_and_limits)}</p></div>
+ <div class="blk dom"><h3><small>Domain expansion</small>${E(d.name.replace(/^Domain Expansion:\s*/,''))}</h3><p>${E(d.description)}</p></div>
+ <div><h3>Signature moves</h3><ul>${p.signature_moves.map(m=>`<li>${E(m)}</li>`).join('')}</ul><h3>Binding vow</h3><p>${E(p.binding_vow)}</p></div>
+ <div><h3>Stats</h3>${Object.entries(p.stats).map(([k,v])=>`<div class="st"><span>${E(L[k]||k)}</span><div class="bar"><span style="width:${Number(v)*10}%"></span></div><b>${E(v)}</b></div>`).join('')}</div>
+ <div><h3>Strengths</h3><ul>${p.strengths.map(m=>`<li>${E(m)}</li>`).join('')}</ul></div><div><h3>Weaknesses</h3><ul>${p.weaknesses.map(m=>`<li>${E(m)}</li>`).join('')}</ul></div>
+ <div class="blk"><h3>Backstory</h3><p>${E(p.backstory)}</p></div></div></div>`;
+ dlg.classList.add('on');dlg.scrollTop=0;document.body.style.overflow='hidden';document.getElementById('x').focus();
+ document.getElementById('x').addEventListener('click',close)}
+function close(){location.hash=last==='rank'?'rank':'roster'}
+dlg.addEventListener('click',e=>{if(e.target===dlg)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dlg.classList.contains('on'))close()});
+window.addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>

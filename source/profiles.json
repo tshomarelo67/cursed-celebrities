@@ -1,0 +1,658 @@
+[
+  {
+    "id": "tom-holland",
+    "name": "Tom Holland",
+    "known_for": "Actor",
+    "title": "The Friendly Neighborhood Sorcerer",
+    "grade": "Grade 1",
+    "affiliation": "Tokyo Jujutsu High",
+    "cursed_technique": {
+      "name": "Silk Thread Reflex",
+      "description": "Tom spins cursed energy into near-invisible threads that he swings from, ties enemies up with, and uses as tripwires. The threads hum when danger is close, giving him a 'tingle' a split second before any attack lands.",
+      "rules_and_limits": "Threads need an anchor point. In an open field with nothing to attach to, the technique is almost useless."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Endless Rooftop Night",
+      "description": "A city skyline at midnight, strung with glowing webs. Anyone inside is caught in the web the moment they move, and Tom always knows exactly where they are."
+    },
+    "signature_moves": [
+      "Web Snare",
+      "Backflip Barrage",
+      "Spoiler Burst (a blast of energy he can't help releasing early)"
+    ],
+    "binding_vow": "He vows never to reveal his technique's secrets, which doubles the strength of his threads. Breaking it by accident would cost him his powers for a day.",
+    "strengths": [
+      "Elite acrobatics and dodging",
+      "Danger sense",
+      "Great in cities"
+    ],
+    "weaknesses": [
+      "Weak in open spaces",
+      "Accidentally spoils his own plans"
+    ],
+    "backstory": "A first-year at Tokyo Jujutsu High who trained as a dancer and gymnast before his technique awakened. Teachers call him the most agile student in a decade. He keeps leaking mission details to classmates by mistake, so he's never told the full plan.",
+    "stats": {
+      "cursed_energy": 7,
+      "technique": 8,
+      "physical": 9,
+      "intelligence": 6,
+      "domain": 7
+    },
+    "power_rating": 78
+  },
+  {
+    "id": "sydney-sweeney",
+    "name": "Sydney Sweeney",
+    "known_for": "Actor",
+    "title": "The Euphoric Spellcaster",
+    "grade": "Grade 1",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Spotlight Projection",
+      "description": "Sydney can step into any role she has studied and take on that character's abilities for a short time. The more emotional the role, the stronger the borrowed power.",
+      "rules_and_limits": "She must stay in character. If she breaks, the technique ends instantly and she is stunned for three seconds."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Endless Film Set",
+      "description": "A huge soundstage with lights, cameras and a director's chair. Everyone inside becomes an extra in her scene and must follow the script she writes."
+    },
+    "signature_moves": [
+      "Method Shift",
+      "Close-Up Strike",
+      "Final Take"
+    ],
+    "binding_vow": "She only uses roles she has fully rehearsed, which makes every transformation flawless.",
+    "strengths": [
+      "Hugely versatile",
+      "Strong emotional cursed energy",
+      "Reads opponents like scripts"
+    ],
+    "weaknesses": [
+      "Breaking character ends the technique",
+      "Needs rehearsal time"
+    ],
+    "backstory": "A sorcerer from a quiet rural family who discovered she could become anyone she studied closely. She works alone, taking contracts that need a sorcerer who can blend in. She also restores old cursed tools as a hobby, like fixing up classic cars.",
+    "stats": {
+      "cursed_energy": 7,
+      "technique": 9,
+      "physical": 6,
+      "intelligence": 7,
+      "domain": 8
+    },
+    "power_rating": 80
+  },
+  {
+    "id": "timothee-chalamet",
+    "name": "Timothée Chalamet",
+    "known_for": "Actor",
+    "title": "The Desert Prophet",
+    "grade": "Semi-Grade 1",
+    "affiliation": "Kyoto Jujutsu High",
+    "cursed_technique": {
+      "name": "Spice Sight",
+      "description": "Timothée breathes in a golden cursed dust that lets him see a few seconds into the future. He uses those visions to move exactly where an enemy's attack isn't.",
+      "rules_and_limits": "Each use makes his visions blurrier. Overuse leaves him nearly blind for an hour."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Sea of Shifting Sand",
+      "description": "An endless desert under twin moons. The sand swallows anyone who moves rhythmically, and giant sandworm-shaped curses rise to strike."
+    },
+    "signature_moves": [
+      "Prescient Step",
+      "Sandwalk",
+      "Worm Rider Charge"
+    ],
+    "binding_vow": "He vows to never fight on a full stomach, sharpening his future sight.",
+    "strengths": [
+      "Precognition",
+      "Graceful movement",
+      "Big stage presence"
+    ],
+    "weaknesses": [
+      "Fragile in close combat",
+      "Visions fade with overuse"
+    ],
+    "backstory": "A quiet, poetic Kyoto student who wears his school uniform like a fashion statement. Rumor says he once walked into a sandstorm and came back three days later with golden eyes and no memory of where he'd been.",
+    "stats": {
+      "cursed_energy": 7,
+      "technique": 8,
+      "physical": 5,
+      "intelligence": 8,
+      "domain": 8
+    },
+    "power_rating": 76
+  },
+  {
+    "id": "ishowspeed",
+    "name": "IShowSpeed",
+    "known_for": "Streamer",
+    "title": "The Unhinged Speedster",
+    "grade": "Grade 1",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Hype Overload",
+      "description": "Speed feeds on the energy of a live crowd. The more people watching, the faster and stronger he gets, with no ceiling during a big stream.",
+      "rules_and_limits": "With no audience, he drops to a Grade 3. He also can't control where the energy goes once it peaks."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Live Chat Colosseum",
+      "description": "A stadium packed with screaming fans and floating chat messages. The chaos is so loud no one inside can concentrate on using their technique, except Speed."
+    },
+    "signature_moves": [
+      "SIUUU Shockwave",
+      "Backflip Barrage",
+      "Bark Blast"
+    ],
+    "binding_vow": "He vows to always stream his fights live, which multiplies his audience boost.",
+    "strengths": [
+      "Unmatched energy",
+      "Unpredictable",
+      "Gets stronger in crowds"
+    ],
+    "weaknesses": [
+      "Nothing to work with alone",
+      "Poor control"
+    ],
+    "backstory": "A sorcerer who discovered his technique during a stream when his excitement accidentally exorcised a curse hiding in his room. He has no formal training and no plan, but somehow it keeps working.",
+    "stats": {
+      "cursed_energy": 9,
+      "technique": 5,
+      "physical": 8,
+      "intelligence": 4,
+      "domain": 7
+    },
+    "power_rating": 79
+  },
+  {
+    "id": "mrbeast",
+    "name": "MrBeast",
+    "known_for": "YouTuber",
+    "title": "The Grand Challenger",
+    "grade": "Special Grade",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Challenge Contract",
+      "description": "Jimmy creates a challenge, and anyone who accepts it is bound by cursed rules until it ends. Winners get a reward, and losers lose their cursed energy for the day.",
+      "rules_and_limits": "The challenge must be fair and the prize must be real, or the contract won't form."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Last One Standing",
+      "description": "A giant game-show arena with a countdown clock. Everyone inside must compete in a challenge of his design, and the last one standing keeps their technique."
+    },
+    "signature_moves": [
+      "$10,000 Barrage",
+      "Elimination Round",
+      "Philanthropy Shield (heals allies)"
+    ],
+    "binding_vow": "He gives away a share of every reward he earns, which lets him create bigger challenges.",
+    "strengths": [
+      "Huge cursed energy reserves",
+      "Controls the rules of a fight",
+      "Heals and supports allies"
+    ],
+    "weaknesses": [
+      "Challenges have to be fair",
+      "Needs prep time"
+    ],
+    "backstory": "A sorcerer who turned exorcisms into massive events, inviting other sorcerers to compete. He has more allies than any sorcerer alive and funds half the jujutsu world's equipment.",
+    "stats": {
+      "cursed_energy": 10,
+      "technique": 9,
+      "physical": 5,
+      "intelligence": 8,
+      "domain": 10
+    },
+    "power_rating": 92
+  },
+  {
+    "id": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "known_for": "Footballer",
+    "title": "The Eternal Striker",
+    "grade": "Special Grade",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Perfect Form",
+      "description": "Ronaldo's body never declines. His technique stores every hour of training as cursed energy, making him stronger and faster every year instead of weaker.",
+      "rules_and_limits": "He must train every single day. Missing a day drains a year of stored energy."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Stadium of Seven",
+      "description": "A packed stadium with a giant number seven on the pitch. Every strike he makes inside is a sure hit, and he leaps impossibly high."
+    },
+    "signature_moves": [
+      "SIUUU Impact Landing",
+      "Knuckleball Cannon",
+      "Header from the Sky"
+    ],
+    "binding_vow": "He vows never to stop training, which keeps his body at its peak forever.",
+    "strengths": [
+      "Peak physical body",
+      "Huge jumps",
+      "Iron discipline"
+    ],
+    "weaknesses": [
+      "Must train daily",
+      "Pride makes him take every challenge"
+    ],
+    "backstory": "Born on a small island, he trained harder than anyone around him until his discipline awakened his technique. He is still the most physically gifted sorcerer in the world, and his rivalry with Messi is legendary.",
+    "stats": {
+      "cursed_energy": 8,
+      "technique": 8,
+      "physical": 10,
+      "intelligence": 7,
+      "domain": 9
+    },
+    "power_rating": 91
+  },
+  {
+    "id": "lionel-messi",
+    "name": "Lionel Messi",
+    "known_for": "Footballer",
+    "title": "The Quiet Genius",
+    "grade": "Special Grade",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Gravity Dribble",
+      "description": "Messi bends space around his feet. Opponents feel the ground tilt toward him, and he slips through gaps that shouldn't exist.",
+      "rules_and_limits": "It works best at close range. Ranged attackers give him trouble."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Field of Infinite Space",
+      "description": "A peaceful green pitch where everything slows down except Messi. He calmly walks through every attack before striking once."
+    },
+    "signature_moves": [
+      "Ankle-Breaker Step",
+      "Curling Free Kick",
+      "Silent Finish"
+    ],
+    "binding_vow": "He vows to speak little during fights, which sharpens his focus to perfection.",
+    "strengths": [
+      "Incredible control",
+      "Calm under pressure",
+      "Reads every gap"
+    ],
+    "weaknesses": [
+      "Weak against long-range fighters",
+      "Doesn't intimidate"
+    ],
+    "backstory": "A small kid from Argentina who was told he was too short to be a sorcerer. He kept training, and his technique turned out to be one of the most refined ever seen. He and Ronaldo push each other to new heights.",
+    "stats": {
+      "cursed_energy": 8,
+      "technique": 10,
+      "physical": 7,
+      "intelligence": 9,
+      "domain": 9
+    },
+    "power_rating": 91
+  },
+  {
+    "id": "usain-bolt",
+    "name": "Usain Bolt",
+    "known_for": "Sprinter",
+    "title": "The Lightning Bolt",
+    "grade": "Special Grade",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Lightning Sprint",
+      "description": "Bolt turns his cursed energy into raw speed. In a straight line, he moves faster than anything alive, leaving a trail of lightning behind him.",
+      "rules_and_limits": "He is slow to turn. Sharp corners and tight spaces cancel his advantage."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: The 9.58 Track",
+      "description": "A glowing stadium race track. Inside, everyone else moves in slow motion, and Bolt finishes every attack before they react."
+    },
+    "signature_moves": [
+      "Lightning Pose Strike",
+      "Track Burst",
+      "Victory Lap"
+    ],
+    "binding_vow": "He vows to always strike his famous pose before a big attack. It telegraphs the move but triples its power.",
+    "strengths": [
+      "Fastest sorcerer alive",
+      "Huge confidence",
+      "Terrifying straight-line attacks"
+    ],
+    "weaknesses": [
+      "Weak at turning",
+      "Pose gives a warning"
+    ],
+    "backstory": "Bolt grew up in Jamaica, where he outran a curse as a teenager and realized his speed wasn't normal. He retired from missions years ago but still shows up when something needs to be caught.",
+    "stats": {
+      "cursed_energy": 8,
+      "technique": 8,
+      "physical": 10,
+      "intelligence": 6,
+      "domain": 8
+    },
+    "power_rating": 88
+  },
+  {
+    "id": "michael-jackson",
+    "name": "Michael Jackson",
+    "known_for": "Musician",
+    "title": "The King of Cursed Pop",
+    "grade": "Special Grade",
+    "affiliation": "Independent (legend)",
+    "cursed_technique": {
+      "name": "Moonwalk Rhythm",
+      "description": "Michael moves to a rhythm only he can hear. Anyone who hears his music is pulled into the beat, and their movements follow his choreography.",
+      "rules_and_limits": "If the rhythm breaks, the control ends. Loud noises can disrupt it."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Thriller Night",
+      "description": "A moonlit stage surrounded by dancing figures. Everyone inside is forced to dance to his song, unable to attack until the music ends."
+    },
+    "signature_moves": [
+      "Smooth Criminal Lean",
+      "Moonwalk Glide",
+      "Billie Jean Spotlight"
+    ],
+    "binding_vow": "He vows to wear one glove, giving that hand ten times the cursed energy.",
+    "strengths": [
+      "Total crowd control",
+      "Amazing footwork",
+      "Inspires allies"
+    ],
+    "weaknesses": [
+      "Loud noise breaks his rhythm",
+      "Weak once the music stops"
+    ],
+    "backstory": "A legendary sorcerer remembered as one of the greatest ever. Stories say his technique turned whole crowds into allies with a single song. His spirit is honored at the top of every ranking.",
+    "stats": {
+      "cursed_energy": 10,
+      "technique": 10,
+      "physical": 7,
+      "intelligence": 8,
+      "domain": 10
+    },
+    "power_rating": 94
+  },
+  {
+    "id": "donald-trump",
+    "name": "Donald Trump",
+    "known_for": "Businessman and politician",
+    "title": "The Deal Maker",
+    "grade": "Special Grade",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Art of the Deal",
+      "description": "Trump can make a binding deal with anyone who agrees, even an enemy. The terms always lean slightly in his favor.",
+      "rules_and_limits": "The other side has to agree to the deal. If they stay silent, it doesn't form."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Grand Rally",
+      "description": "A huge rally with roaring crowds and bright stage lights. The crowd's energy powers him up, and everyone inside hears his voice everywhere."
+    },
+    "signature_moves": [
+      "You're Fired (forced removal from a fight)",
+      "Tremendous Shockwave",
+      "Golden Tower Defense"
+    ],
+    "binding_vow": "He vows to always give his opponents a nickname before fighting, which weakens their confidence.",
+    "strengths": [
+      "Powerful binding deals",
+      "Fueled by crowds",
+      "Unshakeable confidence"
+    ],
+    "weaknesses": [
+      "Silence beats his deals",
+      "Hates losing"
+    ],
+    "backstory": "A businessman turned sorcerer who built skyscrapers out of cursed energy. He's one of the most recognized figures in the jujutsu world, and wherever he goes a crowd follows.",
+    "stats": {
+      "cursed_energy": 9,
+      "technique": 8,
+      "physical": 5,
+      "intelligence": 7,
+      "domain": 9
+    },
+    "power_rating": 86
+  },
+  {
+    "id": "xi-jinping",
+    "name": "Xi Jinping",
+    "known_for": "Politician",
+    "title": "The Long Strategist",
+    "grade": "Special Grade",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Five-Year Plan",
+      "description": "Xi plans fights far in advance. Every move he prepares stores cursed energy, which releases all at once when the plan is complete.",
+      "rules_and_limits": "Surprises he didn't plan for force him to start over."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: The Great Road",
+      "description": "An endless road lined with lanterns, stretching across mountains. Inside, every path leads back to him, and opponents can't escape."
+    },
+    "signature_moves": [
+      "Belt and Road Bind",
+      "Long March",
+      "Silk Wall"
+    ],
+    "binding_vow": "He vows to never rush a fight, which multiplies the power of his finished plans.",
+    "strengths": [
+      "Master strategist",
+      "Huge stored energy",
+      "Patience"
+    ],
+    "weaknesses": [
+      "Surprises reset his plan",
+      "Slow to start"
+    ],
+    "backstory": "A calm, patient sorcerer who believes the best fights are won before they begin. He is known for thinking decades ahead, and his rivals say you never see his move coming until it's already finished.",
+    "stats": {
+      "cursed_energy": 9,
+      "technique": 9,
+      "physical": 5,
+      "intelligence": 9,
+      "domain": 9
+    },
+    "power_rating": 87
+  },
+  {
+    "id": "pope-leo-xiv",
+    "name": "Pope Leo XIV",
+    "known_for": "Pope",
+    "title": "The Blessed Barrier",
+    "grade": "Special Grade",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Sanctuary",
+      "description": "Pope Leo creates barriers of pure, peaceful cursed energy. Nothing hostile can pass through, and allies inside slowly heal.",
+      "rules_and_limits": "It only protects; he cannot attack with it."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Cathedral of Light",
+      "description": "A vast, quiet cathedral filled with golden light. Inside, all violence stops, and every curse is calmed."
+    },
+    "signature_moves": [
+      "Blessing Shield",
+      "Peaceful Light",
+      "Shepherd's Guidance"
+    ],
+    "binding_vow": "He vows never to attack anyone, which makes his barriers the strongest in the world.",
+    "strengths": [
+      "Strongest barriers",
+      "Heals allies",
+      "Stops fights without harm"
+    ],
+    "weaknesses": [
+      "No offense",
+      "Must protect others first"
+    ],
+    "backstory": "A gentle sorcerer from Chicago who spent years serving communities in Peru before being chosen as a leader. His technique is purely protective, and he's known for ending fights instead of winning them.",
+    "stats": {
+      "cursed_energy": 9,
+      "technique": 9,
+      "physical": 3,
+      "intelligence": 9,
+      "domain": 10
+    },
+    "power_rating": 85
+  },
+  {
+    "id": "elon-musk",
+    "name": "Elon Musk",
+    "known_for": "Entrepreneur",
+    "title": "The Rocket Sorcerer",
+    "grade": "Special Grade",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Launch Sequence",
+      "description": "Elon builds cursed-energy machines on the spot: rockets, drones and armored suits. The longer he plans, the bigger the machine.",
+      "rules_and_limits": "Many of his creations explode on the first try. He learns from each failure, but it takes time."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Red Planet Colony",
+      "description": "A red, dusty planet under two moons, filled with rockets. Gravity changes on his command, and rockets rain down on enemies."
+    },
+    "signature_moves": [
+      "Starship Barrage",
+      "Neural Link Jam",
+      "Self-Driving Strike"
+    ],
+    "binding_vow": "He vows to always aim for the impossible. When he fails, his next attempt is twice as strong.",
+    "strengths": [
+      "Creative inventions",
+      "Gets stronger after failure",
+      "Huge resources"
+    ],
+    "weaknesses": [
+      "First tries often explode",
+      "Spread across too many projects"
+    ],
+    "backstory": "A sorcerer who left his home country young and built a fortune turning cursed energy into technology. He's always chasing a bigger goal and is never short of new ideas.",
+    "stats": {
+      "cursed_energy": 9,
+      "technique": 9,
+      "physical": 4,
+      "intelligence": 9,
+      "domain": 9
+    },
+    "power_rating": 87
+  },
+  {
+    "id": "jensen-huang",
+    "name": "Jensen Huang",
+    "known_for": "Tech CEO",
+    "title": "The Leather-Jacket Processor",
+    "grade": "Special Grade",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Parallel Processing",
+      "description": "Jensen splits his cursed energy into thousands of tiny streams that think and act at the same time. He can calculate every possible move at once.",
+      "rules_and_limits": "It overheats. After long fights he must stop and cool down."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: The Graphics Core",
+      "description": "A glowing green circuit board city. Inside, every enemy move is predicted and countered instantly by millions of processors."
+    },
+    "signature_moves": [
+      "Ray-Traced Beam",
+      "Tensor Barrage",
+      "Leather Jacket Guard"
+    ],
+    "binding_vow": "He vows to always wear his leather jacket, which doubles his defense.",
+    "strengths": [
+      "Unmatched calculation",
+      "Powers up allies",
+      "Unflappable"
+    ],
+    "weaknesses": [
+      "Overheats",
+      "Less physical"
+    ],
+    "backstory": "He started out working at a diner and grew up to build the most powerful cursed processors in the world. Every sorcerer using advanced tech relies on his chips.",
+    "stats": {
+      "cursed_energy": 9,
+      "technique": 10,
+      "physical": 4,
+      "intelligence": 10,
+      "domain": 9
+    },
+    "power_rating": 88
+  },
+  {
+    "id": "sam-altman",
+    "name": "Sam Altman",
+    "known_for": "Tech CEO",
+    "title": "The Thinking Machine",
+    "grade": "Grade 1",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Prompt Construct",
+      "description": "Sam creates cursed-energy assistants that can learn any technique they see. The more they watch, the stronger they get.",
+      "rules_and_limits": "His assistants need lots of energy to train, and they can't act without his instructions."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: The Training Cluster",
+      "description": "A huge server hall humming with power. Inside, his assistants learn every technique used and use it back on the enemy."
+    },
+    "signature_moves": [
+      "Context Window",
+      "Scaling Strike",
+      "Iterative Update"
+    ],
+    "binding_vow": "He vows to always improve his assistants after each fight, letting them learn from defeat.",
+    "strengths": [
+      "Learns fast",
+      "Many allies",
+      "Adaptable"
+    ],
+    "weaknesses": [
+      "Needs huge energy",
+      "Assistants depend on him"
+    ],
+    "backstory": "A sorcerer who believes everyone should have a cursed assistant. He's one of the most debated figures in the jujutsu world, with some calling him a visionary and others a gamble.",
+    "stats": {
+      "cursed_energy": 8,
+      "technique": 9,
+      "physical": 3,
+      "intelligence": 9,
+      "domain": 8
+    },
+    "power_rating": 82
+  },
+  {
+    "id": "lebron-james",
+    "name": "LeBron James",
+    "known_for": "Basketball player",
+    "title": "The King of the Court",
+    "grade": "Special Grade",
+    "affiliation": "Independent",
+    "cursed_technique": {
+      "name": "Court Vision",
+      "description": "LeBron sees the whole battlefield from above. He knows where every ally and enemy is and can pass cursed energy to allies to boost them.",
+      "rules_and_limits": "Works best with a team. He's weaker fighting alone."
+    },
+    "domain_expansion": {
+      "name": "Domain Expansion: Final Four Arena",
+      "description": "A massive basketball arena. Inside, LeBron and his allies move perfectly together, and every slam dunk lands as a sure hit."
+    },
+    "signature_moves": [
+      "Chase-Down Block",
+      "Tomahawk Slam",
+      "Assist Pass"
+    ],
+    "binding_vow": "He vows to always play for the team, which doubles the power of every ally he boosts.",
+    "strengths": [
+      "Great leader",
+      "Huge body and speed",
+      "Lasts forever"
+    ],
+    "weaknesses": [
+      "Weaker alone",
+      "Takes on too much"
+    ],
+    "backstory": "A kid from Akron who became a living legend. He has outlasted every rival and still leads the strongest teams in the jujutsu world.",
+    "stats": {
+      "cursed_energy": 9,
+      "technique": 9,
+      "physical": 9,
+      "intelligence": 9,
+      "domain": 9
+    },
+    "power_rating": 90
+  }
+]
